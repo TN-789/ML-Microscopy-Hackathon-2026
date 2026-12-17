@@ -1,0 +1,16 @@
+# Local secrets
+.env
+.env.*
+
+# Datasets
+/data/
+
+# Python and Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ruff_cache/
+
+# macOS
+.DS_Store
