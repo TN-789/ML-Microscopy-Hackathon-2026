@@ -70,7 +70,3 @@ The [primary holdout](results/local.json) shifts irregular masks by 91 rows and 
 The blend was slightly worse than the directional GP on the primary holdout. To evaluate boundary persistence, the [stop study](results/stop_study.json) tested five missing heights (24, 42, 54, 67 and 77 rows) in both scanning directions on three partial scans. Across these 30 related tests, 25% boundary weight had the lowest average NRMSE and CRPS among 0%, 25%, 50%, 75% and 100%. The same trials selected and assessed the weight, so this is exploratory evidence.
 
 The organizer's scores informed model development and selection. The hidden heights themselves never entered training. The results describe this benchmark, with no independent estimate for new materials or other modalities. Sharp edges can blur, and a plausible continuation may hide unexpected features.
-
-## Credits
-
-Challenge by Aditya Raghavan, University of Tennessee, Knoxville. AFM height scans from the Kalinin group via [DTMicroscope](https://github.com/pycroscopy/DTMicroscope).
