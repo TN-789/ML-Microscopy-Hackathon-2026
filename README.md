@@ -73,4 +73,4 @@ The organizer's scores informed model development and selection. The hidden heig
 
 ## Credits
 
-Challenge by Aditya Raghavan, University of Tennessee, Knoxville. AFM height scans from the Kalinin group via [DTMicroscope](https://github.com/pycroscopy/DTMicroscope). Developed with OpenAI Codex.
+Challenge by Aditya Raghavan, University of Tennessee, Knoxville. AFM height scans from the Kalinin group via [DTMicroscope](https://github.com/pycroscopy/DTMicroscope).
