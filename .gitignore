@@ -5,6 +5,17 @@
 # Datasets
 /data/
 
+# Private planning notes, presentation materials and local exports
+/docs/
+/.vscode/
+/results/*.zip
+/results/*.pdf
+/results/*.mp4
+/results/*.srt
+/results/fills.png
+/results/errors.png
+/results/per_image*.json
+
 # Python and Jupyter
 .venv/
 __pycache__/
